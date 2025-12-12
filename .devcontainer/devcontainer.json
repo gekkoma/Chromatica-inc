@@ -1,0 +1,16 @@
+
+{
+  "name": "Chromatica-INC",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:0-18",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.live-server",
+        "ms-vscode.live-share"
+      ]
+    }
+  }
+}
